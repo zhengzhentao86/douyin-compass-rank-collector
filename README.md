@@ -1,4 +1,28 @@
-# 抖音罗盘爆款视频采集 Skill
+# 抖音罗盘爆款榜采集｜整理行业爆款榜单
+
+从有权限的抖店罗盘整理竞品视频榜单，保留指标口径，交付素材清单与共性分析。
+
+[郑镇涛 AI 电商技能库](https://zhengzhentao86.github.io/ai-ecommerce-skills/) · [在线示例](https://zhengzhentao86.github.io/ai-ecommerce-skills/douyin-compass-rank-collector.html) · [English](README_EN.md) · [下载技能包](https://github.com/zhengzhentao86/douyin-compass-rank-collector/releases/latest/download/douyin-compass-rank-collector.zip)
+
+## 这样开始
+
+已授权的抖店罗盘账号、类目、时间、榜单与数量。飞书交付需要 lark-cli 及写入权限。
+
+> 整理近七天杯壶类目行业视频榜前十，标明日期和排名指标。
+
+**教学示例**　先记录类目、时间窗口和排序字段。把观看排行和支付排行分开，支付区间原样保留，不推算精确成交额。
+
+```bash
+npx skills add zhengzhentao86/douyin-compass-rank-collector --skill douyin-compass-rank-collector
+```
+
+[安装说明](docs/INSTALLATION.md) · [案例](docs/EXAMPLES.md) · [常见问题](docs/FAQ.md) · [场景选择](docs/USE-CASES.md)
+
+相关技能　[品牌视频经营分析](https://github.com/zhengzhentao86/brand-video-analysis) · [直播切片剪辑](https://github.com/zhengzhentao86/live-stream-clip-editor)
+
+**许可**　本仓库公开可见，未提供独立的开源许可证。商用、改编或再分发前请向作者确认授权。
+
+---
 
 > 由抖音电商认证讲师郑镇涛免费开源-联系小助理7838053（微信）学习 AI 电商
 >
@@ -26,12 +50,6 @@
 1. 确保电脑上已登录你的抖店后台（首次使用豆包会引导登录，截图见仓库内 `shop-login.png`、`compass-permission.png`）。
 2. 对豆包说：「采集抖店爆款视频」，并告诉它榜单类型、时间范围、行业类目、要下载多少条。
 3. 它会自动打开罗盘、逐条采集并下载原视频，最后给出飞书文档和 HTML 报告。
-
-## 安装提醒与使用播报
-
-- 安装后**第 1 次使用**，豆包会在回复里告知作者来源与咨询方式。
-- 之后每满 **10 次**使用（第 10、20、30……次）会再播报一次。
-- 计数只保存在本机 `~/.douyin-compass-rank-collector/usage.json`，只记次数与时间，不上传任何内容。
 
 ## 目录说明
 
